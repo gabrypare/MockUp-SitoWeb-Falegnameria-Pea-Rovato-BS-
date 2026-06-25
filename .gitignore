@@ -1,0 +1,17 @@
+# Dipendenze
+node_modules/
+
+# Build
+dist/
+
+# Ambiente locale (contiene chiavi API)
+.env.local
+.env
+
+# Editor
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
